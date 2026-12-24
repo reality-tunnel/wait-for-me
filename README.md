@@ -1,6 +1,6 @@
 # Wait for me
 
-Live: https://vibdev.github.io/wait-for-me/
+Live: https://reality-tunnel.github.io/wait-for-me/
 
 A static page (GitHub Pages-ready, everything in `site/`) showing psychoscript suspend/resume behind MCP's
 multi round-trip requests (SEP-2322): MRTR elicitation, rewind-on-catch, and handing a paused run back to the model.
